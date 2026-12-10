@@ -1,0 +1,217 @@
+{
+  "desktop": {
+    "main_states": [
+      {
+        "time": 0.504,
+        "phase": "0",
+        "title": "Рождение\nстихии.",
+        "width": 1440,
+        "scrollWidth": 1440
+      },
+      {
+        "time": 9.312,
+        "phase": "1",
+        "title": "Энергия\nматерии.",
+        "width": 1440,
+        "scrollWidth": 1440
+      },
+      {
+        "time": 12.504,
+        "phase": "2",
+        "title": "Характер\nв деталях.",
+        "width": 1440,
+        "scrollWidth": 1440
+      },
+      {
+        "time": 19.488,
+        "phase": "3",
+        "title": "Стихия\nв архитектуре.",
+        "width": 1440,
+        "scrollWidth": 1440
+      }
+    ],
+    "states": [
+      {
+        "time": 0.352,
+        "phase": "01 / ФРАГМЕНТЫ",
+        "seek": "44",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "copyBottom": 686.921875,
+        "visualTop": 215.609375,
+        "visualBottom": 684.390625,
+        "controlsTop": 797
+      },
+      {
+        "time": 2.4,
+        "phase": "02 / СБОРКА",
+        "seek": "300",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "copyBottom": 700.953125,
+        "visualTop": 215.609375,
+        "visualBottom": 684.390625,
+        "controlsTop": 797
+      },
+      {
+        "time": 5.8,
+        "phase": "03 / ФАКТУРА",
+        "seek": "725",
+        "width": 1440,
+        "scrollWidth": 1440,
+        "copyBottom": 659.015625,
+        "visualTop": 215.609375,
+        "visualBottom": 684.390625,
+        "controlsTop": 797
+      }
+    ],
+    "playing": true,
+    "paused": true,
+    "reduced_motion_toggle": {
+      "motion": "off",
+      "videoVisible": false
+    },
+    "errors": []
+  },
+  "mobile": {
+    "main_states": [
+      {
+        "time": 0.504,
+        "phase": "0",
+        "title": "Рождение\nстихии.",
+        "width": 393,
+        "scrollWidth": 393
+      },
+      {
+        "time": 9.312,
+        "phase": "1",
+        "title": "Энергия\nматерии.",
+        "width": 393,
+        "scrollWidth": 393
+      },
+      {
+        "time": 12.504,
+        "phase": "2",
+        "title": "Характер\nв деталях.",
+        "width": 393,
+        "scrollWidth": 393
+      },
+      {
+        "time": 19.488,
+        "phase": "3",
+        "title": "Стихия\nв архитектуре.",
+        "width": 393,
+        "scrollWidth": 393
+      }
+    ],
+    "states": [
+      {
+        "time": 0.352,
+        "phase": "01 / ФРАГМЕНТЫ",
+        "seek": "44",
+        "width": 393,
+        "scrollWidth": 393,
+        "copyBottom": 393.609375,
+        "visualTop": 405.609375,
+        "visualBottom": 600.140625,
+        "controlsTop": 734.1875
+      },
+      {
+        "time": 2.4,
+        "phase": "02 / СБОРКА",
+        "seek": "300",
+        "width": 393,
+        "scrollWidth": 393,
+        "copyBottom": 393.609375,
+        "visualTop": 405.609375,
+        "visualBottom": 600.140625,
+        "controlsTop": 734.1875
+      },
+      {
+        "time": 5.8,
+        "phase": "03 / ФАКТУРА",
+        "seek": "725",
+        "width": 393,
+        "scrollWidth": 393,
+        "copyBottom": 404.328125,
+        "visualTop": 416.328125,
+        "visualBottom": 610.859375,
+        "controlsTop": 734.1875
+      }
+    ],
+    "playing": true,
+    "paused": true,
+    "reduced_motion_toggle": {
+      "motion": "off",
+      "videoVisible": false
+    },
+    "errors": []
+  },
+  "ceramic-brick.glb": {
+    "meshes": 1,
+    "watertight": true,
+    "triangles": 78772
+  },
+  "ceramic-fragments.glb": {
+    "meshes": 12,
+    "watertight": true,
+    "triangles": 203092
+  },
+  "vulkany-reference-film.mp4": {
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1280,
+          "height": 720,
+          "nb_frames": "576"
+        }
+      ],
+      "format": {
+        "duration": "24.000000"
+      }
+    },
+    "full_decode_ok": true
+  },
+  "ceramic-3d-study.mp4": {
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1280,
+          "height": 720,
+          "nb_frames": "192"
+        }
+      ],
+      "format": {
+        "duration": "8.000000"
+      }
+    },
+    "full_decode_ok": true
+  },
+  "vulkany-integrated-film.mp4": {
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1280,
+          "height": 720,
+          "nb_frames": "576"
+        }
+      ],
+      "format": {
+        "duration": "24.000000"
+      }
+    },
+    "full_decode_ok": true
+  },
+  "catalog.html_unchanged": true,
+  "media-register.csv_unchanged": true,
+  "assets/vulkany-reference-film.mp4_unchanged": true
+}

@@ -1,0 +1,16 @@
+{
+  "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+  "brick_vertices": 39388,
+  "brick_triangles": 78772,
+  "watertight_brick": true,
+  "fragments": 12,
+  "fragment_triangles": 203092,
+  "watertight_fragments": 12,
+  "resolution": [
+    1280,
+    720
+  ],
+  "fps": 24,
+  "duration": 8,
+  "method": "offline mesh; 1536px directional PCF shadow map; emissive interior fracture surfaces; atmospheric compositing; keyframed movement, no physics solver"
+}

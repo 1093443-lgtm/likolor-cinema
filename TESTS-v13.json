@@ -1,0 +1,75 @@
+{
+  "desktop": {
+    "keyboard_phase_times": [
+      0.2,
+      1.7,
+      5.4
+    ],
+    "play_pause": true,
+    "no_overflow": true,
+    "errors": [],
+    "reduced_motion_no_autoplay": true
+  },
+  "mobile": {
+    "keyboard_phase_times": [
+      0.2,
+      1.7,
+      5.4
+    ],
+    "play_pause": true,
+    "no_overflow": true,
+    "errors": [],
+    "reduced_motion_no_autoplay": true
+  },
+  "architecture-concept.mp4": {
+    "decode": true,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "width": 1280,
+          "height": 720,
+          "nb_frames": "144"
+        }
+      ]
+    }
+  },
+  "vulkany-integrated-film.mp4": {
+    "decode": true,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "width": 1280,
+          "height": 720,
+          "nb_frames": "576"
+        }
+      ]
+    }
+  },
+  "ceramic-3d-study.mp4": {
+    "decode": true,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "width": 1280,
+          "height": 720,
+          "nb_frames": "192"
+        }
+      ]
+    }
+  },
+  "catalog.html": {
+    "unchanged": true
+  },
+  "media-register.csv": {
+    "unchanged": true
+  },
+  "assets/vulkany-integrated-film.mp4": {
+    "unchanged": true
+  }
+}
